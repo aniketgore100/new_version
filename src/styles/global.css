@@ -1,0 +1,17 @@
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#0B1B33;background:#fff}
+a{color:#1F80FF;text-decoration:none}a:hover{color:#0F66D9}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.ph{background:linear-gradient(135deg,#EEF3F9,#E3EAF3);border:1px dashed #A9B8CC;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#51627A;font-size:13px;font-weight:500;text-align:center;padding:12px;box-sizing:border-box}
+.card:hover{border-color:#1F80FF !important;box-shadow:0 8px 24px rgba(11,27,51,.08)}
+.nav a{color:#0B1B33;font-weight:500;font-size:15px}
+@media (max-width:760px){.hide-m{display:none !important}.stack-m{grid-template-columns:1fr !important}}
+@keyframes tkscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.track{animation:tkscroll 40s linear infinite}.marquee:hover .track{animation-play-state:paused}
+.ltrack{animation:tkscroll 70s linear infinite}.marquee:hover .ltrack{animation-play-state:paused}
+.ptrack{animation:tkscroll 45s linear infinite}.marquee:hover .ptrack{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.track,.ltrack,.ptrack{animation:none}}
+.acc>a:hover{color:#fff}
+.mlink:hover{background:#F0F6FF}
+@media (max-width:760px){.acc{flex-direction:column;height:auto !important}.acc>a{min-height:200px;flex:none !important}}
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:130px}
