@@ -38,8 +38,9 @@ export default function Header() {
             </a>
           </nav>
           {' '}
-          <a href="#contact" style={{ background: "#1F80FF", color: "#fff", padding: "12px 20px", borderRadius: "10px", fontWeight: "600", fontSize: "15px" }}>
+          <a href="#contact" className="pill pill-dark">
             Talk to an Expert
+            <span className="pill-arrow" aria-hidden="true">→</span>
           </a>
         </div>
         {' '}

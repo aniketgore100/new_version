@@ -83,8 +83,8 @@ export function StickyCta() {
 
   return (
     <div className={show ? 'cta-bar show' : 'cta-bar'}>
-      <span>Planning a deployment?</span>
-      <a className="btn btn-primary" href={mailto('Quote request')}>Get a Quote →</a>
+      <span>Planning a Deployment?</span>
+      <a className="btn btn-primary" href={mailto('Talk to an expert')}>Talk to an Expert</a>
     </div>
   );
 }
