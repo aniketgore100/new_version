@@ -1,4 +1,4 @@
-body{margin:0;font-family:Inter,system-ui,sans-serif;color:#0B1B33;background:#fff}
+body{margin:0;font-family:Montserrat,system-ui,sans-serif;color:#0B1B33;background:#fff}
 a{color:#1F80FF;text-decoration:none}a:hover{color:#0F66D9}
 .wrap{max-width:1240px;margin:0 auto;padding:0 32px;box-sizing:border-box}
 .ph{background:linear-gradient(135deg,#EEF3F9,#E3EAF3);border:1px dashed #A9B8CC;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#51627A;font-size:13px;font-weight:500;text-align:center;padding:12px;box-sizing:border-box}
