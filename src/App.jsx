@@ -1,5 +1,6 @@
 import { Routes, Route, Navigate } from 'react-router-dom';
 import ScrollManager from './components/ScrollManager.jsx';
+import { ScrollReveal, StickyCta } from './components/Marketing.jsx';
 import Home from './pages/Home.jsx';
 import RC500 from './pages/products/RC500.jsx';
 import RC500Outdoor from './pages/products/RC500Outdoor.jsx';
@@ -32,6 +33,8 @@ export default function App() {
         <Route path="/products/st120" element={<ST120 />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
+      <ScrollReveal />
+      <StickyCta />
     </>
   );
 }
